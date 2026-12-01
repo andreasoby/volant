@@ -48,8 +48,8 @@
         "announcement_BxgCk9": {
           "type": "_announcement",
           "settings": {
-            "text": "NOVEMBER UDGIVELSE KAN KØBES NU",
-            "link": "https://www.volant-vin.dk/products/november-degustation",
+            "text": "JUL- OG NYTÅRSUDGIVELSER KAN KØBES NU",
+            "link": "shopify://collections/degustation",
             "font": "var(--font-accent--family)",
             "font_size": "0.75rem",
             "weight": "",

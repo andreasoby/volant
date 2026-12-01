@@ -398,7 +398,7 @@
     "bundle_products": {
       "type": "bundle-products",
       "settings": {
-        "heading": "I november udgivelsen",
+        "heading": "I denne udgivelsen",
         "section_width": "page-width",
         "show_on_mobile": true,
         "show_on_desktop": true

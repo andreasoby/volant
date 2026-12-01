@@ -529,7 +529,7 @@
             "image_ratio": "3 / 4",
             "card_gap": 16,
             "outer_padding": 0,
-            "background_color": "#EADEC6",
+            "background_color": "#eadec6",
             "card_1_enabled": true,
             "card_1_collection": "hvidvine-fra-bourgogne",
             "card_1_image": "shopify://shop_images/R0009217.jpg",
@@ -597,7 +597,7 @@
           "settings": {
             "media_type": "image",
             "image": "shopify://shop_images/Untitled_2-2.png",
-            "link": "https://www.volant-vin.dk/products/november-degustation",
+            "link": "shopify://collections/degustation",
             "video_loop": true,
             "video_autoplay": false,
             "image_position": "cover",
@@ -714,7 +714,7 @@
               "type": "button",
               "settings": {
                 "label": "Se Dégustation",
-                "link": "https://www.volant-vin.dk/products/november-degustation",
+                "link": "shopify://collections/degustation",
                 "open_in_new_tab": false,
                 "style_class": "button",
                 "custom_button_background": "{{ settings.color_palette.foreground }}",

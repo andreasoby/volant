@@ -841,7 +841,6 @@
         "producer_hdLzMM",
         "producer_K383Tf"
       ],
-      "disabled": true,
       "name": "t:names.producer_carousel",
       "settings": {
         "cards_source": "manual",

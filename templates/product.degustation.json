@@ -841,6 +841,7 @@
         "producer_hdLzMM",
         "producer_K383Tf"
       ],
+      "disabled": true,
       "name": "t:names.producer_carousel",
       "settings": {
         "cards_source": "manual",
@@ -1004,7 +1005,7 @@
             "mobile_columns": "2",
             "image_ratio": "2 / 3",
             "card_gap": 16,
-            "outer_padding": 40,
+            "outer_padding": 0,
             "background_color": "#eadec6",
             "card_1_enabled": true,
             "card_1_collection": "nyeste-vine",

@@ -35,7 +35,7 @@
           "name": "t:names.announcement",
           "settings": {
             "text": "DÉGUSTATION",
-            "link": "https://www.volant-vin.dk/products/november-degustation",
+            "link": "shopify://collections/degustation",
             "font": "var(--font-accent--family)",
             "font_size": "0.75rem",
             "weight": "",

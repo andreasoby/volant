@@ -775,9 +775,9 @@
                 "text_JLrwGR": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>Tre vine, udvalgt af os, hver den 1. i måneden. Nye hjemkomster, sjældne flasker og årstidens vine, samlet i én udgivelse og til en besparelse.</p>",
+                    "text": "<p>Tre vine, udvalgt af os, den 1. i hver måned.</p><p>Decemberudgivelsen af Dégustation byder på både jule- og nytårsvarianter, samlet til en særlig pris.</p>",
                     "width": "fit-content",
-                    "max_width": "narrow",
+                    "max_width": "normal",
                     "alignment": "left",
                     "type_preset": "rte",
                     "font": "var(--font-body--family)",

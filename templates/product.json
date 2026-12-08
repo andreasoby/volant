@@ -505,7 +505,7 @@
           "type": "text",
           "name": "t:names.header",
           "settings": {
-            "text": "<h2>Du ville også kunne lide</h2>",
+            "text": "<h2>Du vil også kunne lide</h2>",
             "width": "fit-content",
             "max_width": "normal",
             "alignment": "left",
@@ -716,7 +716,7 @@
             "image_ratio": "3 / 4",
             "card_gap": 16,
             "outer_padding": 0,
-            "background_color": "#EADEC6",
+            "background_color": "#eadec6",
             "card_1_enabled": true,
             "card_1_collection": "rodvine-fra-bourgogne",
             "card_1_image": "shopify://shop_images/R0009443.jpg",

@@ -32,6 +32,11 @@
   </head>
 
   <body class="page-width-{{ settings.page_width }} card-hover-effect-{{ settings.card_hover_effect }}">
+    {% if additional_checkout_buttons %}
+  <div style="display: none !important">
+    {{ content_for_additional_checkout_buttons }}
+  </div>
+{% endif %}
     {% render 'skip-to-content-link', href: '#MainContent', text: 'accessibility.skip_to_text' %}
 
     {% render 'chat-drawer' %}

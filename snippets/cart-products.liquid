@@ -243,7 +243,18 @@
                             <div class="cart-items__variant">
                               <dt class="visually-hidden">{{ option.name }}:</dt>
                               <dd>
-                                {{- option.value -}}
+                                {%- assign option_value_lower = option.value | downcase -%}
+{%- if option_value_lower contains 'flaske' -%}
+  {%- assign bottles_per_item = option.value | split: ' ' | first | plus: 0 -%}
+  {%- if bottles_per_item > 0 -%}
+    {%- assign bottle_count = bottles_per_item | times: item.quantity -%}
+    {{- bottle_count }} {% if bottle_count == 1 %}flaske{% else %}flasker{% endif %}
+  {%- else -%}
+    {{- option.value | escape -}}
+  {%- endif -%}
+{%- else -%}
+  {{- option.value | escape -}}
+{%- endif -%}
                                 {%- if forloop.last != true %},&nbsp;{% endif -%}
                               </dd>
                             </div>

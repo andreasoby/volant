@@ -221,13 +221,18 @@
                     {%- if item.item_components.size != 0 -%}
                       <ul class="cart-items__bundle list-unstyled">
                         {%- for component in item.item_components -%}
-                          <li>
-                            {{- component.title -}}
-                            {%- if component.quantity > 1 -%}
-                              <span> × {{ component.quantity }}</span>
-                            {%- endif -%}
-                          </li>
-                        {%- endfor -%}
+  <li>
+    {%- if component.title contains ' - 1 flaske' -%}
+      {{- component.title | replace: ' - 1 flaske', '' | escape }} -
+      {{ component.quantity }} {% if component.quantity == 1 %}flaske{% else %}flasker{% endif %}
+    {%- else -%}
+      {{- component.title | escape -}}
+      {%- if component.quantity > 1 -%}
+        <span> × {{ component.quantity }}</span>
+      {%- endif -%}
+    {%- endif -%}
+  </li>
+{%- endfor -%}
                       </ul>
                     {%- endif -%}
                   </div>

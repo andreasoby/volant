@@ -56,7 +56,7 @@
               "type": "image",
               "name": "t:names.image",
               "settings": {
-                "image": "shopify://shop_images/R0009730.jpg",
+                "image": "shopify://shop_images/Tegnebraet_1.jpg",
                 "link": "shopify://collections/alle-produkter",
                 "hide_on_mobile": false,
                 "image_ratio": "portrait",
@@ -81,7 +81,7 @@
               "type": "image",
               "name": "t:names.image",
               "settings": {
-                "image": "shopify://shop_images/R0010216.jpg",
+                "image": "shopify://shop_images/Tegnebraet_1-1.jpg",
                 "link": "shopify://collections/alle-produkter",
                 "hide_on_mobile": true,
                 "image_ratio": "portrait",
@@ -106,7 +106,7 @@
               "type": "image",
               "name": "t:names.image",
               "settings": {
-                "image": "shopify://shop_images/R0009422.jpg",
+                "image": "shopify://shop_images/Tegnebraet_1-2.jpg",
                 "link": "shopify://collections/alle-produkter",
                 "hide_on_mobile": true,
                 "image_ratio": "portrait",

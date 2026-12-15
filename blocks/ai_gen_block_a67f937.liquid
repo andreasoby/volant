@@ -86,20 +86,6 @@
       display: none;
     }
   }
-  @media screen and (max-width: 749px) {
-  [class^="ai-collection-grid-"]:not([class*="__"]) {
-    width: 100%;
-    padding-inline: 8px;
-  }
-
-  [class*="__items"] {
-    column-gap: 8px;
-  }
-
-  [class*="__media"] {
-    aspect-ratio: 2 / 3;
-  }
-}
 {% endstyle %}
 
 <div class="ai-collection-grid-{{ ai_gen_id }}" {{ block.shopify_attributes }}>

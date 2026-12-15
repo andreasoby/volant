@@ -77,9 +77,13 @@
     outline-offset: 4px;
   }
 
-  @media screen and (max-width: 749px) {
+    @media screen and (max-width: 749px) {
     .ai-collection-grid-{{ ai_gen_id }}__items {
       grid-template-columns: repeat({{ block.settings.mobile_columns }}, minmax(0, 1fr));
+    }
+
+    .ai-collection-grid-{{ ai_gen_id }}__card:nth-child(n + 3) {
+      display: none;
     }
   }
 {% endstyle %}
